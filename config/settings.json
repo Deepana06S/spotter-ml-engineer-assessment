@@ -1,0 +1,36 @@
+{
+  "random_seed": 42,
+  "paths": {
+    "train_data": "data/train_test.csv",
+    "validation_data": "data/validation.csv",
+    "validation_template": "data/validation_predictions_template.csv",
+    "december_inputs": "data/december_chart_inputs.csv",
+    "validation_predictions_out": "validation_predictions.csv",
+    "december_predictions_copy": "outputs/december_chart_predictions.csv",
+    "model_artifact": "models/hybrid_freight_model.pkl",
+    "model_metadata": "models/model_metadata.json",
+    "reports_dir": "reports",
+    "figures_dir": "reports/figures"
+  },
+  "model": {
+    "huber_alpha": 15.0,
+    "huber_epsilon": 1.25,
+    "huber_max_iter": 1500,
+    "huber_tol": 0.0001,
+    "lgbm_params": {
+      "objective": "huber",
+      "alpha": 0.08,
+      "n_estimators": 600,
+      "learning_rate": 0.03,
+      "num_leaves": 31,
+      "max_depth": 6,
+      "min_child_samples": 60,
+      "subsample": 0.85,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.85,
+      "reg_alpha": 1.0,
+      "reg_lambda": 15.0
+    },
+    "min_predicted_rpm": 0.25
+  }
+}

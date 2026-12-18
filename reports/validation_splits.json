@@ -1,0 +1,62 @@
+{
+  "total_rows": 48000,
+  "primary_1m_holdout": {
+    "train_range": [
+      "2025-01-01",
+      "2025-09-30"
+    ],
+    "val_range": [
+      "2025-10-01",
+      "2025-10-31"
+    ],
+    "train_rows": 43147,
+    "val_rows": 4853,
+    "unseen_pickup_in_oct": [],
+    "unseen_delivery_in_oct": [],
+    "unseen_routes_in_oct": 6
+  },
+  "horizon_2m_holdout": {
+    "train_range": [
+      "2025-01-01",
+      "2025-08-31"
+    ],
+    "val_range": [
+      "2025-09-01",
+      "2025-10-31"
+    ],
+    "train_rows": 38477,
+    "val_rows": 9523
+  },
+  "expanding_window_folds": [
+    {
+      "val_month": "2025-08",
+      "train_end": "2025-07-31",
+      "train_rows": 33718,
+      "val_rows": 4759,
+      "train_mean_rate": 2373.785151254523,
+      "val_mean_rate": 2338.407661273377,
+      "train_mean_rpm": 2.21361906175403,
+      "val_mean_rpm": 2.188584370966633
+    },
+    {
+      "val_month": "2025-09",
+      "train_end": "2025-08-31",
+      "train_rows": 38477,
+      "val_rows": 4670,
+      "train_mean_rate": 2369.40951191621,
+      "val_mean_rate": 2406.374012847966,
+      "train_mean_rpm": 2.2105226640760085,
+      "val_mean_rpm": 2.2297249726276376
+    },
+    {
+      "val_month": "2025-10",
+      "train_end": "2025-09-30",
+      "train_rows": 43147,
+      "val_rows": 4853,
+      "train_mean_rate": 2373.410351356989,
+      "val_mean_rate": 2379.051374407583,
+      "train_mean_rpm": 2.2126010190238867,
+      "val_mean_rpm": 2.2397625947405086
+    }
+  ]
+}

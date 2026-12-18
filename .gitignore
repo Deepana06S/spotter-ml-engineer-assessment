@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Assessment datasets and private predictions
+data/
+train-test.csv
+validation.csv
+validation-predictions-template*.csv
+december-chart-inputs.csv
+freight-rate-ml-assessment-*.pdf
+requirements (1).txt
+*.pkl
+
+# Generated model and output artifacts
+models/*.pkl
+outputs/
+scorer_results/
+!outputs/december_chart_predictions.csv
+!scorer_results/
+!scorer_results/candidate_december.png

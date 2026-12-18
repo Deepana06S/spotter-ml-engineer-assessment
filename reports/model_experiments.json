@@ -1,0 +1,243 @@
+{
+  "quote_signal_trap": {
+    "oct": {
+      "mae": 124.32224425239416,
+      "rmse": 650.3262811806943,
+      "r2": 0.8189912363852688,
+      "medae": 51.1265963386536,
+      "mape": 0.06224059746421086
+    },
+    "aug": {
+      "mae": 140.3662940865829,
+      "rmse": 620.5213055323247,
+      "r2": 0.8229758197329502,
+      "medae": 68.21740354662302,
+      "mape": 0.07095311297728732
+    }
+  },
+  "primary_oct_no_te": [
+    {
+      "mae": 231.30495570141687,
+      "rmse": 683.8653433130296,
+      "r2": 0.7998395899450672,
+      "medae": 114.08255974557022,
+      "mape": 0.10927255954373813,
+      "model": "Baseline_EquipMedianRPM",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 0.01
+    },
+    {
+      "mae": 138.33439358397317,
+      "rmse": 649.9597030894654,
+      "r2": 0.8191952421211651,
+      "medae": 65.71213994719483,
+      "mape": 0.08074419590678554,
+      "model": "Ridge",
+      "target_mode": "rate",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 0.1
+    },
+    {
+      "mae": 113.80503387298589,
+      "rmse": 645.5737417294073,
+      "r2": 0.821627168490329,
+      "medae": 37.28150449134455,
+      "mape": 0.05372584780126693,
+      "model": "Ridge",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 0.09
+    },
+    {
+      "mae": 105.52442455162242,
+      "rmse": 646.3113816369397,
+      "r2": 0.8212193139574335,
+      "medae": 30.463142913365687,
+      "mape": 0.049688748650612645,
+      "model": "HuberRegressor",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 10.93
+    },
+    {
+      "mae": 133.38201529306187,
+      "rmse": 654.1296653551867,
+      "r2": 0.8168678129628887,
+      "medae": 47.56734467865272,
+      "mape": 0.06215789854599598,
+      "model": "RandomForest",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 20.36
+    },
+    {
+      "mae": 115.61447448163493,
+      "rmse": 648.6340156239546,
+      "r2": 0.8199320452126286,
+      "medae": 37.017219718072056,
+      "mape": 0.05467610971787779,
+      "model": "ExtraTrees",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 6.0
+    },
+    {
+      "mae": 159.77142614113112,
+      "rmse": 663.1323347190495,
+      "r2": 0.8117922939908041,
+      "medae": 49.76097028963659,
+      "mape": 0.07201344721040658,
+      "model": "HistGB_L2",
+      "target_mode": "rate",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 2.75
+    },
+    {
+      "mae": 111.53928013414097,
+      "rmse": 649.3387433360642,
+      "r2": 0.8195405522866559,
+      "medae": 34.48316301744239,
+      "mape": 0.052025608972908664,
+      "model": "HistGB_L1_DistWt",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 14.86
+    },
+    {
+      "mae": 186.05212468369675,
+      "rmse": 674.4831772018832,
+      "r2": 0.8052940444468681,
+      "medae": 63.08222379701829,
+      "mape": 0.0809926771220573,
+      "model": "LightGBM_L2",
+      "target_mode": "rate",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 4.77
+    },
+    {
+      "mae": 174.4748239757409,
+      "rmse": 668.3085952565731,
+      "r2": 0.8088426131815537,
+      "medae": 65.38395748462153,
+      "mape": 0.0794875027663527,
+      "model": "LightGBM_L2",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 3.34
+    },
+    {
+      "mae": 109.6105855442406,
+      "rmse": 648.8632310212208,
+      "r2": 0.819804757282619,
+      "medae": 34.379317093071904,
+      "mape": 0.05108298413653807,
+      "model": "LightGBM_L1_DistWt",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 8.97
+    },
+    {
+      "mae": 108.15915170126699,
+      "rmse": 648.2908630111409,
+      "r2": 0.820122520712884,
+      "medae": 32.70164895467565,
+      "mape": 0.05034510655731365,
+      "model": "LightGBM_Huber_DistWt",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 3.95
+    },
+    {
+      "mae": 110.34788749251672,
+      "rmse": 648.78195688469,
+      "r2": 0.8198498955948453,
+      "medae": 34.464145028548955,
+      "mape": 0.051632139578854735,
+      "model": "LightGBM_L1",
+      "target_mode": "log_rate",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 3.85
+    },
+    {
+      "mae": 158.43347368546327,
+      "rmse": 659.8236240134063,
+      "r2": 0.81366573997078,
+      "medae": 54.64126390457204,
+      "mape": 0.07261466563301752,
+      "model": "XGBoost_L2",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 7.9
+    },
+    {
+      "mae": 187235762.88246033,
+      "rmse": 223238350.17585942,
+      "r2": -21329201641.693623,
+      "medae": 155860627.40249997,
+      "mape": 77790.92800104822,
+      "model": "XGBoost_Huber_DistWt",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 4.99
+    },
+    {
+      "mae": 121.24751686875365,
+      "rmse": 651.187605665941,
+      "r2": 0.8185114448395788,
+      "medae": 35.18856146812436,
+      "mape": 0.05366042727178014,
+      "model": "XGBoost_L1_DistWt",
+      "target_mode": "rpm",
+      "include_qs": false,
+      "include_te": false,
+      "seconds": 9.35
+    }
+  ],
+  "unseen_city_te_False": {
+    "mae": 108.89476582983136,
+    "rmse": 723.5157032188529,
+    "r2": 0.8003948562926663,
+    "medae": 33.788223531497295,
+    "mape": 0.05283310687365971
+  },
+  "unseen_city_te_True": {
+    "mae": 107.50549270031895,
+    "rmse": 722.7797834813214,
+    "r2": 0.8008007041780769,
+    "medae": 34.1541567287386,
+    "mape": 0.052506280906700294
+  },
+  "oct_with_te": {
+    "mae": 108.84325278863673,
+    "rmse": 649.2562658573338,
+    "r2": 0.8195863924437636,
+    "medae": 32.896792707530494,
+    "mape": 0.05067721576397277
+  },
+  "heldout_stress_cities": [
+    "Bakersfield",
+    "Hartford",
+    "Memphis",
+    "New York",
+    "San Antonio",
+    "Toledo",
+    "Tulsa",
+    "Washington"
+  ]
+}
